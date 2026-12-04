@@ -23,3 +23,4 @@ Run `ruff check .`, `ruff format --check .`, `mypy .`, and `pytest` inside the e
 - Snake-case filenames
 - No code comments. Make the code explain itself with clear names, tests, or types. Put the reason for a change in the PR description.
 - Method examples in `methods/` are the exception: they follow one standard format, with comments for reading a token (when the method needs one), initializing, calling the method and inspecting the response, because each one doubles as a code snippet on docs.slack.dev and runs through the Slack CLI. Don't remove these comments or ask for them to be removed.
+- Block Kit examples in `block-kit/` keep the docstring that `block-kit/AGENTS.md` asks for.
