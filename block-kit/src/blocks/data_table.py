@@ -1,7 +1,6 @@
-from slack_sdk.models.blocks import (
-    DataTableBlock,
-    RawTextObject,
-    RichTextBlock,
+from slack_sdk.models.blocks import DataTableBlock, RichTextBlock
+from slack_sdk.models.blocks.basic_components import RawTextObject
+from slack_sdk.models.blocks.block_elements import (
     RichTextElementParts,
     RichTextSectionElement,
 )
