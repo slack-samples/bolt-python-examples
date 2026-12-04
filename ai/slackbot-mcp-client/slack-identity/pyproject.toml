@@ -5,7 +5,7 @@ requires-python = ">=3.10"
 dependencies = [
     "httpx2==2.16.0",
     "mcp==2.3.0",
-    "slack_bolt==1.30.0",
+    "slack_bolt==1.31.0",
     "slack_cli_hooks==0.3.0",
     "slack_sdk==3.48.0",
     "starlette==1.9.0",
