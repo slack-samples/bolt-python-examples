@@ -45,7 +45,7 @@ def example01() -> DataTableBlock:
                     elements=[
                         RichTextSectionElement(
                             elements=[
-                                RichTextElementParts.Text(text="Green"),
+                                RichTextElementParts.Text(text="Green "),
                                 RichTextElementParts.Text(
                                     text="review",
                                     style=RichTextElementParts.TextStyle(italic=True),
