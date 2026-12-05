@@ -69,7 +69,7 @@ $ slack run chat_post_message.py  # Make the request
 
 ### entity
 
-- **[entity.presentComments](https://docs.slack.dev/reference/methods/entity.presentComments)**: Provide comments for Work Objects. Apps call this method to send per-user flexpane comment data to the client. [Implementation](./src/entity/entity_present_comments.py).
+- **[entity.presentComments](https://docs.slack.dev/reference/methods/entity.presentComments)**: Provide comments for work objects. Apps call this endpoint to send per-user flexpane comment data to the client. [Implementation](./src/entity/entity_present_comments.py).
 
 ### slackbot
 
