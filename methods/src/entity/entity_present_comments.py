@@ -16,7 +16,7 @@ response = client.entity_presentComments(
                 "user_id": "U123456789",
             },
             "timestamp": 1741164235,
-            "id": "comment-unique-identifier-001",
+            "id": "comment-unique-id-001",
             "url": "your.app/item/1/comment/1",
             "can_edit": True,
             "can_delete": True,
@@ -29,6 +29,7 @@ response = client.entity_presentComments(
                 {
                     "text": "External User",
                     "icon": {
+                        "alt_text": "Summary of image's content",
                         "url": "...",
                     },
                 },
@@ -63,18 +64,18 @@ response = client.entity_presentComments(
                 "email": "firstname.lastname@domain.com",
             },
             "timestamp": 1741164358,
-            "id": "comment-unique-identifier-002",
+            "id": "comment-unique-id-002",
             "url": "your.app/item/1/comment/2",
-            "thread_root_id": "comment-unique-identifier-001",
+            "thread_root_id": "comment-unique-id-001",
             "comment": {
                 "value": "Plain text comment",
                 "format": "markdown",
             },
         },
     ],
-    trigger_id="1234567890123.1234567890123.abcdef01234567890abcdef012345689",
     can_post_comment=True,
     delete_action_id="your-delete-action-id",
+    trigger_id="1234567890123.1234567890123.abcdef01234567890abcdef012345689",
 )
 
 # Inspect the response
