@@ -59,6 +59,7 @@ $ slack run chat_post_message.py  # Make the request
 
 - **[bookmarks.add](https://docs.slack.dev/reference/methods/bookmarks.add)**: Add bookmark to a channel. [Implementation](./src/bookmarks/bookmarks_add.py).
 - **[bookmarks.edit](https://docs.slack.dev/reference/methods/bookmarks.edit)**: Edit bookmark. [Implementation](./src/bookmarks/bookmarks_edit.py).
+- **[bookmarks.list](https://docs.slack.dev/reference/methods/bookmarks.list)**: List bookmark for the channel. [Implementation](./src/bookmarks/bookmarks_list.py).
 
 ### canvases
 
