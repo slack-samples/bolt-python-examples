@@ -10,9 +10,9 @@ client = WebClient(token=token)
 
 # Call the bookmarks.add method
 response = client.bookmarks_add(
+    channel_id="C123TGZ4XYX",
     title="bookmark-example",
     type="link",
-    channel_id="C123TGZ4XYX",
     link="http://slack.com",
 )
 
