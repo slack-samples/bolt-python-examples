@@ -51,6 +51,7 @@ $ slack run chat_post_message.py  # Make the request
 - **[assistant.search.context](https://docs.slack.dev/reference/methods/assistant.search.context)**: Searches messages, files, channels and users across your Slack organization. [Implementation](./src/assistant/search/assistant_search_context.py).
 - **[assistant.search.info](https://docs.slack.dev/reference/methods/assistant.search.info)**: Returns search capabilities on a given team. [Implementation](./src/assistant/search/assistant_search_info.py).
 - **[assistant.threads.setStatus](https://docs.slack.dev/reference/methods/assistant.threads.setStatus)**: Set the status for an AI assistant thread. [Implementation](./src/assistant/threads/assistant_threads_set_status.py).
+- **[assistant.threads.setTitle](https://docs.slack.dev/reference/methods/assistant.threads.setTitle)**: Set the title for the given assistant thread. [Implementation](./src/assistant/threads/assistant_threads_set_title.py).
 
 ### blocks
 
