@@ -5,7 +5,7 @@
   },
   "oauth_config": {
     "scopes": {
-      "user": ["todos:write"]
+      "user": ["todos:read", "todos:write"]
     }
   },
   "settings": {
