@@ -7,6 +7,9 @@
     "bot_user": {
       "display_name": "Slack API Methods",
       "always_online": true
+    },
+    "agent_view": {
+      "agent_description": "Example implementations to call \"assistant.threads\" methods"
     }
   },
   "oauth_config": {
