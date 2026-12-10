@@ -83,6 +83,7 @@ $ slack run chat_post_message.py  # Make the request
 
 ### oauth
 
+- **[oauth.v2.access](https://docs.slack.dev/reference/methods/oauth.v2.access)**: Exchanges a temporary OAuth verifier code for an access token. [Implementation](./src/oauth/v2/oauth_v2_access.py).
 - **[oauth.v2.user.access](https://docs.slack.dev/reference/methods/oauth.v2.user.access)**: Exchanges a temporary OAuth verifier code for a user access token. [Implementation](./src/oauth/v2/user/oauth_v2_user_access.py).
 
 ### slackbot
