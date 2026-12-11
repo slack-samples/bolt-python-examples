@@ -10,6 +10,10 @@ A collection of small Slack apps built with Bolt for Python, each showing one fe
 
 To install the Slack plugin for your coding agent, follow [Claude Code, Codex, Cursor, and Other Coding Agents](./README.md#claude-code-codex-cursor-and-other-coding-agents) in the README.
 
+## Slack Skills
+
+Slack skills are pre-installed in `.agents/skills` (and `.claude/skills` for Claude Code). Use them for Slack work. If the Slack plugin is installed, prefer its `slack:` skills, such as `slack:block-kit`, which may be newer. To update the pre-installed skills, run `npx --yes skills@1 add slackapi/slack-skills-plugin#<tag> --skill '*' --agent universal --agent claude-code --copy --yes` from the repository root, with `<tag>` set to the latest release from https://github.com/slackapi/slack-skills-plugin/releases.
+
 ## Before you finish
 
 Run `ruff check .`, `ruff format --check .`, `mypy .`, and `pytest` inside the example you changed. CI runs the same on every PR.
@@ -18,3 +22,5 @@ Run `ruff check .`, `ruff format --check .`, `mypy .`, and `pytest` inside the e
 
 - Snake-case filenames
 - No code comments. Make the code explain itself with clear names, tests, or types. Put the reason for a change in the PR description.
+- Method examples in `methods/` are the exception: they follow one standard format, with comments for reading a token (when the method needs one), initializing, calling the method and inspecting the response, because each one doubles as a code snippet on docs.slack.dev and runs through the Slack CLI. Don't remove these comments or ask for them to be removed.
+- Block Kit examples in `block-kit/` keep the numbered names, `example01()`, `example02()` and so on, and the docstring that `block-kit/AGENTS.md` asks for, because docs.slack.dev embeds them by line range and the numbering matches across the JavaScript, Python and Java examples. Don't rename them or propose renaming them.
