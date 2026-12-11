@@ -5,7 +5,7 @@
   },
   "oauth_config": {
     "scopes": {
-      "user": ["admin.conversations:write"]
+      "user": ["admin.conversations:manage_objects", "admin.conversations:write"]
     }
   },
   "settings": {
