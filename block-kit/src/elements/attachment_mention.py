@@ -10,7 +10,7 @@ def example01() -> RichTextBlock:
     Renders as a rich app attachment or entity reference.
     https://docs.slack.dev/reference/block-kit/block-elements/attachment-mention-element/
 
-    An attachment mention referencing an app attachment by URL.
+    A rich text block with an attachment mention in a section.
     """
     block = RichTextBlock(
         elements=[
