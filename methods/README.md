@@ -88,6 +88,7 @@ $ slack run chat_post_message.py  # Make the request
 
 - **[oauth.v2.access](https://docs.slack.dev/reference/methods/oauth.v2.access)**: Exchanges a temporary OAuth verifier code for an access token. [Implementation](./src/oauth/v2/oauth_v2_access.py).
 - **[oauth.v2.beginShortTokenRotation](https://docs.slack.dev/reference/methods/oauth.v2.beginShortTokenRotation)**: Call this to rotate the secret on an old API token with a short secret. Must be paired with a call to oauth.v2.completeShortTokenRotation to confirm the change. [Implementation](./src/oauth/v2/oauth_v2_begin_short_token_rotation.py).
+- **[oauth.v2.completeShortTokenRotation](https://docs.slack.dev/reference/methods/oauth.v2.completeShortTokenRotation)**: Call this to finish rotating the secret on an old API token with a short secret. Must be paired with a call to oauth.v2.beginShortTokenRotation to start the process. [Implementation](./src/oauth/v2/oauth_v2_complete_short_token_rotation.py).
 - **[oauth.v2.user.access](https://docs.slack.dev/reference/methods/oauth.v2.user.access)**: Exchanges a temporary OAuth verifier code for a user access token. [Implementation](./src/oauth/v2/user/oauth_v2_user_access.py).
 
 ### slackbot
