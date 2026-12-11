@@ -173,7 +173,7 @@ def example04() -> DataVisualizationBlock:
             type="line",
             series=[
                 DataVisualizationSeries(
-                    name="Dunder Mifflin Infinity Website",
+                    name="Infinity Website",
                     data=[
                         DataVisualizationDataPoint(
                             label="Week 1",
@@ -198,7 +198,7 @@ def example04() -> DataVisualizationBlock:
                     ],
                 ),
                 DataVisualizationSeries(
-                    name="Dunder Mifflin In-store",
+                    name="In-store",
                     data=[
                         DataVisualizationDataPoint(
                             label="Week 1",
