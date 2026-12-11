@@ -1,4 +1,5 @@
 import os
+import time
 
 from slack_sdk import WebClient
 
@@ -9,9 +10,11 @@ token = os.environ.get("SLACK_TOKEN")
 client = WebClient(token=token)
 
 # Call the slackbot.traces.list method
+day = 24 * 60 * 60
+until = int(time.time()) - day
 response = client.slackbot_traces_list(
-    since=1790985600,
-    until=1791244800,
+    since=until - 7 * day,
+    until=until,
 )
 
 # Inspect the response
