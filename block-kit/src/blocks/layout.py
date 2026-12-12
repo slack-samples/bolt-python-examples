@@ -25,18 +25,24 @@ def example01() -> LayoutBlock:
                 items=[
                     LayoutItem(
                         block=SectionBlock(
-                            text=MarkdownTextObject(text="*Stage*\nNegotiation")
-                        )
+                            text=MarkdownTextObject(
+                                text="*Stage*\nNegotiation",
+                            ),
+                        ),
                     ),
                     LayoutItem(
                         block=SectionBlock(
-                            text=MarkdownTextObject(text="*Amount*\n$125,000")
-                        )
+                            text=MarkdownTextObject(
+                                text="*Amount*\n$125,000",
+                            ),
+                        ),
                     ),
                     LayoutItem(
                         block=SectionBlock(
-                            text=MarkdownTextObject(text="*Close*\n2026-08-15")
-                        )
+                            text=MarkdownTextObject(
+                                text="*Close*\n2026-08-15",
+                            ),
+                        ),
                     ),
                 ],
             ),
@@ -45,9 +51,9 @@ def example01() -> LayoutBlock:
                     LayoutItem(
                         block=SectionBlock(
                             text=MarkdownTextObject(
-                                text="*Next Steps*\nSchedule sponsor meeting and finalize agreement"
-                            )
-                        )
+                                text="*Next Steps*\nSchedule sponsor meeting and finalize agreement",
+                            ),
+                        ),
                     ),
                 ],
             ),
@@ -59,11 +65,15 @@ def example01() -> LayoutBlock:
                         block=ActionsBlock(
                             elements=[
                                 ButtonElement(
-                                    text=PlainTextObject(text="View in Salesforce"),
+                                    text=PlainTextObject(
+                                        text="View in Salesforce",
+                                    ),
                                     style="primary",
                                 ),
                                 ButtonElement(
-                                    text=PlainTextObject(text="Update Stage"),
+                                    text=PlainTextObject(
+                                        text="Update Stage",
+                                    ),
                                     style="danger",
                                 ),
                             ],
