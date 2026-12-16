@@ -3,8 +3,15 @@
     "name": "Slack API Methods",
     "description": "Example implementations to call \"apps\" methods"
   },
+  "features": {
+    "bot_user": {
+      "display_name": "Slack API Methods",
+      "always_online": true
+    }
+  },
   "oauth_config": {
     "scopes": {
+      "bot": ["app_configurations:write"],
       "user": ["app_configurations:write"]
     }
   },
