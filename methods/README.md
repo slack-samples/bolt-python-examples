@@ -97,6 +97,7 @@ $ slack run chat_post_message.py  # Make the request
 
 ### functions
 
+- **[functions.distributions.permissions.add](https://docs.slack.dev/reference/methods/functions.distributions.permissions.add)**: Grant users access to a custom slack function if its permission_type is set to named_entities. [Implementation](./src/functions/distributions/permissions/functions_distributions_permissions_add.py).
 - **[functions.workflows.steps.list](https://docs.slack.dev/reference/methods/functions.workflows.steps.list)**: List the steps of a specific function of a workflow's versions. [Implementation](./src/functions/workflows/steps/functions_workflows_steps_list.py).
 - **[functions.workflows.steps.responses.export](https://docs.slack.dev/reference/methods/functions.workflows.steps.responses.export)**: Download form responses of a workflow. [Implementation](./src/functions/workflows/steps/responses/functions_workflows_steps_responses_export.py).
 
