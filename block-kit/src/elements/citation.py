@@ -10,7 +10,7 @@ def example01() -> RichTextBlock:
     Renders as an AI citation (file, external, web, message, or memory).
     https://docs.slack.dev/reference/block-kit/block-elements/citation-element/
 
-    A rich text block with a citation of a canvas in a section.
+    A rich text block with a citation of a canvas, using a file details object.
     """
     block = RichTextBlock(
         elements=[
@@ -38,7 +38,7 @@ def example01() -> RichTextBlock:
 
 def example02() -> RichTextBlock:
     """
-    A rich text block with web and message citations in a section.
+    A rich text block with two citations in one answer, using web and message details objects.
     """
     block = RichTextBlock(
         elements=[
