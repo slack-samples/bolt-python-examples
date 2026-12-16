@@ -10,7 +10,7 @@ def example01() -> RichTextBlock:
     Renders as a link to a Slack file.
     https://docs.slack.dev/reference/block-kit/block-elements/file-element/
 
-    A rich text block with a file link in a section.
+    A rich text block with a file element in a section.
     """
     block = RichTextBlock(
         elements=[
@@ -28,7 +28,7 @@ def example01() -> RichTextBlock:
 
 def example02() -> RichTextBlock:
     """
-    A rich text block with a titled file link inside a sentence.
+    A rich text block with a file element that has a title and URL, inside a sentence.
     """
     block = RichTextBlock(
         elements=[
