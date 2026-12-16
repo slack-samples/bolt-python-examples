@@ -58,6 +58,7 @@ $ slack run chat_post_message.py  # Make the request
 - **[apps.icon.set](https://docs.slack.dev/reference/methods/apps.icon.set)**: Sets the app icon. [Implementation](./src/apps/icon/apps_icon_set.py).
 - **[apps.managed.permissions.set](https://docs.slack.dev/reference/methods/apps.managed.permissions.set)**: Set who can interact with a managed app. Lets the builder who created a managed app on a partner platform configure the app's permissions, using a user token or bot token from the manager app. Permissions can only be set before the app is installed: if the app is already installed, this method makes no change and returns the app's current permissions. [Implementation](./src/apps/managed/permissions/apps_managed_permissions_set.py).
 - **[apps.managed.teamAccess.revoke](https://docs.slack.dev/reference/methods/apps.managed.teamAccess.revoke)**: Revoke a managed app's access to workspaces in an org. The app stays installed on the org, and only the workspace grants named in `team_ids` are removed. [Implementation](./src/apps/managed/teamAccess/apps_managed_team_access_revoke.py).
+- **[apps.managedInstall](https://docs.slack.dev/reference/methods/apps.managedInstall)**: Install a managed app on behalf of a manager app. [Implementation](./src/apps/apps_managed_install.py).
 
 ### assistant
 
