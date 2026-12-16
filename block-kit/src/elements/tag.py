@@ -11,7 +11,7 @@ def example01() -> RichTextBlock:
     Renders as a colored tag or pill.
     https://docs.slack.dev/reference/block-kit/block-elements/tag-element/
 
-    A rich text block with a tag in a section.
+    A rich text block with a tag without a color.
     """
     block = RichTextBlock(
         elements=[
@@ -65,7 +65,7 @@ def example02() -> RichTextBlock:
 
 def example03() -> RichTextBlock:
     """
-    A rich text block with a status tag on each item of a bulleted list.
+    A rich text block with a bulleted list that has a status tag on each item.
     """
     block = RichTextBlock(
         elements=[
