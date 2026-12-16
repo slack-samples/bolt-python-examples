@@ -10,7 +10,7 @@ def example01() -> RichTextBlock:
     Renders as a link to a Slack list record.
     https://docs.slack.dev/reference/block-kit/block-elements/list-record-element/
 
-    A rich text block with a list record link in a section.
+    A rich text block with a list record element in a section.
     """
     block = RichTextBlock(
         elements=[
@@ -28,7 +28,7 @@ def example01() -> RichTextBlock:
 
 def example02() -> RichTextBlock:
     """
-    A rich text block with a titled list record link inside a sentence.
+    A rich text block with a list record element that has a record_id, title, and URL, inside a sentence.
     """
     block = RichTextBlock(
         elements=[
