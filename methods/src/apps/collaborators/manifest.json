@@ -5,7 +5,7 @@
   },
   "oauth_config": {
     "scopes": {
-      "user": ["app_configurations:write"]
+      "user": ["app_configurations:read", "app_configurations:write"]
     }
   },
   "settings": {
