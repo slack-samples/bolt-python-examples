@@ -95,6 +95,10 @@ $ slack run chat_post_message.py  # Make the request
 - **[entity.acknowledgeCommentAction](https://docs.slack.dev/reference/methods/entity.acknowledgeCommentAction)**: Acknowledge a comment mutation (edit, delete, or post) on a work object entity. Apps call this endpoint to confirm they have processed a comment action, and the backend emits a dedicated RTM event to the user. [Implementation](./src/entity/entity_acknowledge_comment_action.py).
 - **[entity.presentComments](https://docs.slack.dev/reference/methods/entity.presentComments)**: Provide comments for work objects. Apps call this endpoint to send per-user flexpane comment data to the client. [Implementation](./src/entity/entity_present_comments.py).
 
+### functions
+
+- **[functions.workflows.steps.list](https://docs.slack.dev/reference/methods/functions.workflows.steps.list)**: List the steps of a specific function of a workflow's versions. [Implementation](./src/functions/workflows/steps/functions_workflows_steps_list.py).
+
 ### oauth
 
 - **[oauth.v2.access](https://docs.slack.dev/reference/methods/oauth.v2.access)**: Exchanges a temporary OAuth verifier code for an access token. [Implementation](./src/oauth/v2/oauth_v2_access.py).
