@@ -11,8 +11,8 @@
   },
   "oauth_config": {
     "scopes": {
-      "bot": ["app_configurations:write"],
-      "user": ["app_configurations:write"]
+      "bot": ["app_configurations:write", "managed_apps:install"],
+      "user": ["app_configurations:write", "managed_apps:install"]
     }
   },
   "settings": {
