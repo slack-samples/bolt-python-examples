@@ -141,3 +141,4 @@ $ slack run chat_post_message.py  # Make the request
 ### workflows
 
 - **[workflows.triggers.permissions.add](https://docs.slack.dev/reference/methods/workflows.triggers.permissions.add)**: Allows users to run a trigger that has its permission type set to named_entities. [Implementation](./src/workflows/triggers/permissions/workflows_triggers_permissions_add.py).
+- **[workflows.triggers.permissions.list](https://docs.slack.dev/reference/methods/workflows.triggers.permissions.list)**: Returns the permission type of a trigger and if applicable, includes the entities that have been granted access. [Implementation](./src/workflows/triggers/permissions/workflows_triggers_permissions_list.py).
