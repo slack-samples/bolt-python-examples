@@ -14,7 +14,6 @@ response = client.admin_analytics_channels_activity(
     team_id="T1234567890",
     privacy="all",
     channel_ids=["C0123ABCD", "C0456EFGH"],
-    cursor="Y2hhbm5lbHNfYWN0aXZpdHk6QW9JSUtqWTA=",
 )
 
 # Inspect the response
