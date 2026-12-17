@@ -15,7 +15,7 @@ def example01() -> AuthProviderBlock:
         name=PlainTextObject(text="Borant"),
         description=PlainTextObject(text="Get updates from Borant in Slack."),
         is_connected=True,
-        icon_url="https://example.com/borant-logo.png",
+        icon_url="https://docs.slack.dev/img/logos/parrot.png",
         disconnect_url="https://accounts.example.com/disconnect",
         connected_identity=PlainTextObject(text="zev@example.com"),
         connected_context=PlainTextObject(text="Borant Corp workspace"),

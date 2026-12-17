@@ -11,7 +11,10 @@ def example01() -> CardBlock:
     A card with icon, title, subtitle, hero image, body, and an action button.
     """
     block = CardBlock(
-        icon=ImageElement(image_url="https://picsum.photos/36/36", alt_text="Icon"),
+        icon=ImageElement(
+            image_url="https://docs.slack.dev/img/logos/slackbot.png",
+            alt_text="Icon",
+        ),
         title=MarkdownTextObject(
             text="Lumon Industries",
             verbatim=False,
@@ -21,7 +24,8 @@ def example01() -> CardBlock:
             verbatim=False,
         ),
         hero_image=ImageElement(
-            image_url="https://picsum.photos/400/300", alt_text="Sample hero image"
+            image_url="https://docs.slack.dev/img/guides/surfaces/app_home_abstract.png",
+            alt_text="Sample hero image",
         ),
         body=MarkdownTextObject(
             text="Please enjoy each card equally.",

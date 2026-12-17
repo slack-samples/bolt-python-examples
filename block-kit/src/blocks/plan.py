@@ -30,7 +30,6 @@ def example01() -> PlanBlock:
                     ],
                 ),
                 output=RichTextBlock(
-                    block_id="viMWO",
                     elements=[
                         RichTextSectionElement(
                             elements=[
