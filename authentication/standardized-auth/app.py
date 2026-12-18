@@ -47,9 +47,6 @@ def user_connection_callback(client: WebClient, event: dict):
         client.apps_user_connection_requestAuth(
             trigger_id=event["trigger_id"], primary_provider=provider(event["user"])
         )
-    elif event["subtype"] == "disconnect":
-        connections.disconnect(event["user"])
-        show_connection(client, event["user"])
 
 
 @app.event("user_connection_status_requested")
