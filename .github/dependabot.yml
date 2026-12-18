@@ -31,6 +31,14 @@ updates:
       exclude:
         - "slack*"
   - package-ecosystem: "pip"
+    directory: "authentication/standardized-auth"
+    schedule:
+      interval: "daily"
+    cooldown:
+      default-days: 7
+      exclude:
+        - "slack*"
+  - package-ecosystem: "pip"
     directory: "block-kit"
     schedule:
       interval: "daily"
@@ -40,14 +48,6 @@ updates:
         - "slack*"
   - package-ecosystem: "pip"
     directory: "methods"
-    schedule:
-      interval: "daily"
-    cooldown:
-      default-days: 7
-      exclude:
-        - "slack*"
-  - package-ecosystem: "pip"
-    directory: "authentication/standardized-auth"
     schedule:
       interval: "daily"
     cooldown:

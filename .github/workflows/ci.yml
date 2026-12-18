@@ -20,9 +20,9 @@ jobs:
           - "ai/slackbot-mcp-client/no-auth"
           - "ai/slackbot-mcp-client/rich-responses/mcp-apps"
           - "ai/slackbot-mcp-client/slack-identity"
+          - "authentication/standardized-auth"
           - "block-kit"
           - "methods"
-          - "authentication/standardized-auth"
     defaults:
       run:
         working-directory: ${{ matrix.showcase }}
@@ -52,9 +52,9 @@ jobs:
           - "ai/slackbot-mcp-client/no-auth"
           - "ai/slackbot-mcp-client/rich-responses/mcp-apps"
           - "ai/slackbot-mcp-client/slack-identity"
+          - "authentication/standardized-auth"
           - "block-kit"
           - "methods"
-          - "authentication/standardized-auth"
     defaults:
       run:
         working-directory: ${{ matrix.showcase }}
@@ -83,8 +83,8 @@ jobs:
           - "ai/slackbot-mcp-client/no-auth"
           - "ai/slackbot-mcp-client/rich-responses/mcp-apps"
           - "ai/slackbot-mcp-client/slack-identity"
-          - "block-kit"
           - "authentication/standardized-auth"
+          - "block-kit"
     defaults:
       run:
         working-directory: ${{ matrix.showcase }}
