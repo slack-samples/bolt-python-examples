@@ -10,7 +10,7 @@ def test_example01():
         "type": "card",
         "icon": {
             "type": "image",
-            "image_url": "https://picsum.photos/36/36",
+            "image_url": "https://docs.slack.dev/img/logos/slackbot.png",
             "alt_text": "Icon",
         },
         "title": {
@@ -25,7 +25,7 @@ def test_example01():
         },
         "hero_image": {
             "type": "image",
-            "image_url": "https://picsum.photos/400/300",
+            "image_url": "https://docs.slack.dev/img/guides/surfaces/app_home_abstract.png",
             "alt_text": "Sample hero image",
         },
         "body": {

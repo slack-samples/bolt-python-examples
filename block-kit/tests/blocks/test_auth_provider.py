@@ -18,7 +18,7 @@ def test_example01():
             "text": "Get updates from Borant in Slack.",
         },
         "is_connected": True,
-        "icon_url": "https://example.com/borant-logo.png",
+        "icon_url": "https://docs.slack.dev/img/logos/parrot.png",
         "disconnect_url": "https://accounts.example.com/disconnect",
         "connected_identity": {
             "type": "plain_text",

@@ -15,7 +15,7 @@ def example01() -> CarouselBlock:
             CardBlock(
                 block_id="carousel-card-1",
                 icon=ImageElement(
-                    image_url="https://picsum.photos/36/36",
+                    image_url="https://docs.slack.dev/img/logos/slackbot.png",
                     alt_text="Icon",
                 ),
                 title=MarkdownTextObject(
@@ -27,7 +27,7 @@ def example01() -> CarouselBlock:
                     verbatim=False,
                 ),
                 hero_image=ImageElement(
-                    image_url="https://picsum.photos/400/300",
+                    image_url="https://docs.slack.dev/img/guides/surfaces/app_home_abstract.png",
                     alt_text="Sample hero image",
                 ),
                 body=MarkdownTextObject(
@@ -44,7 +44,7 @@ def example01() -> CarouselBlock:
             CardBlock(
                 block_id="carousel-card-2",
                 icon=ImageElement(
-                    image_url="https://picsum.photos/36/36",
+                    image_url="https://docs.slack.dev/img/logos/slackbot.png",
                     alt_text="Icon",
                 ),
                 title=MarkdownTextObject(
@@ -56,7 +56,7 @@ def example01() -> CarouselBlock:
                     verbatim=False,
                 ),
                 hero_image=ImageElement(
-                    image_url="https://picsum.photos/400/300",
+                    image_url="https://docs.slack.dev/img/guides/messaging/message-abstract.png",
                     alt_text="Sample hero image",
                 ),
                 body=MarkdownTextObject(
@@ -73,7 +73,7 @@ def example01() -> CarouselBlock:
             CardBlock(
                 block_id="carousel-card-3",
                 icon=ImageElement(
-                    image_url="https://picsum.photos/36/36",
+                    image_url="https://docs.slack.dev/img/logos/slackbot.png",
                     alt_text="Icon",
                 ),
                 title=MarkdownTextObject(
@@ -85,7 +85,7 @@ def example01() -> CarouselBlock:
                     verbatim=False,
                 ),
                 hero_image=ImageElement(
-                    image_url="https://picsum.photos/400/300",
+                    image_url="https://docs.slack.dev/img/guides/surfaces/modals/modal-abstract.png",
                     alt_text="Sample hero image",
                 ),
                 body=MarkdownTextObject(

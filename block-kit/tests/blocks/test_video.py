@@ -21,6 +21,6 @@ def test_example01():
         },
         "video_url": "https://www.youtube.com/embed/8876OZV_Yy0?feature=oembed&autoplay=1",
         "alt_text": "Use the Events API to create a dynamic App Home",
-        "thumbnail_url": "https://i.ytimg.com/vi/8876OZV_Yy0/hqdefault.jpg",
+        "thumbnail_url": "https://docs.slack.dev/img/guides/block-kit/block_kit_changelog_preview.png",
     }
     assert json.dumps(actual, sort_keys=True) == json.dumps(expected, sort_keys=True)
