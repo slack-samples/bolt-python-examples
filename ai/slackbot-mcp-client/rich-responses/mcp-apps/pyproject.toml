@@ -7,7 +7,7 @@ dependencies = [
     "mcp==2.3.0",
     "slack_bolt==1.31.2",
     "slack_cli_hooks==0.4.1",
-    "slack_sdk==3.52.0",
+    "slack_sdk==3.53.0",
     "starlette==1.9.0",
     "uvicorn==0.54.0",
 ]
