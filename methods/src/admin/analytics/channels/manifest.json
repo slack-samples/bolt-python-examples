@@ -1,0 +1,16 @@
+{
+  "display_information": {
+    "name": "Slack API Methods",
+    "description": "Example implementations to call \"admin.analytics.channels\" methods"
+  },
+  "oauth_config": {
+    "scopes": {
+      "user": ["admin.analytics:read"]
+    }
+  },
+  "settings": {
+    "org_deploy_enabled": true,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}

@@ -10,10 +10,10 @@ def example01() -> ImageBlock:
     An image block using image_url.
     """
     block = ImageBlock(
-        title=PlainTextObject(text="Please enjoy this photo of a kitten"),
+        title=PlainTextObject(text="Please enjoy this photo of a puppy"),
         block_id="image4",
-        image_url="http://placekitten.com/500/500",
-        alt_text="An incredibly cute kitten.",
+        image_url="https://docs.slack.dev/img/logos/oslo.png",
+        alt_text="A black and tan puppy against a blue background.",
     )
     return block
 
@@ -40,7 +40,7 @@ def example03() -> ImageBlock:
     block = ImageBlock(
         title=PlainTextObject(text="Please enjoy this photo of a kitten"),
         block_id="image4",
-        slack_file=SlackFile(id="F0123456"),
+        slack_file=SlackFile(id="F0123456789"),
         alt_text="An incredibly cute kitten.",
     )
     return block
