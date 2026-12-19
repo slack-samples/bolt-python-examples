@@ -7,6 +7,9 @@ Read the [docs](https://docs.slack.dev/apis/web-api/) for explanations of concep
 ## Making a request
 
 ```sh
+$ python3 -m venv .venv  # Create a virtual environment
+$ source .venv/bin/activate  # Activate it, or .\.venv\Scripts\Activate on Windows
+$ pip install -e .  # Install dependencies
 $ cd src/chat  # Navigate to a method family
 $ slack install --environment local  # Create an app
 $ vim chat_post_message.py  # Edit arguments
